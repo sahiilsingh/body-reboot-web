@@ -20,7 +20,7 @@ const Reveal = ({ children, delay = 0, className = "" }: { children: React.React
 export default function Home() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isPending, startTransition] = useTransition();
-  const [formState, setFormState] = useState<{ success?: boolean; message?: string } | null>(null);
+  const [formState, setFormState] = useState<{ success?: boolean; message?: string; error?: string } | null>(null);
 
   const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
